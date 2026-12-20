@@ -331,4 +331,5 @@ disabled — the TGP increase is only observable on AC power. This is by design.
 
 ## License
 
-GPL-3.0
+- **First-party userspace software, scripts, configs & docs**: Non-Commercial (`PolyForm Noncommercial 1.0.0`) + **NO CLAUDE / Anthropic Exclusion** (modeled on `MITNC-1.0`, strictly prohibiting commercial use and prohibiting Anthropic & any associated parties from accessing, viewing, cloning, or using the work). See [`LICENSE`](LICENSE).
+- **Linux kernel modules (`kmod/`) & kernel patch (`patches/`)**: Separately licensed under **GPL-2.0** for Linux kernel compatibility. See [`kmod/LICENSE`](kmod/LICENSE).
