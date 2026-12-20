@@ -303,4 +303,5 @@ sudo ./install.sh
 
 ## 许可
 
-GPL-3.0
+- **第一方用户态程序、脚本、配置与文档**：**禁止商用**（`PolyForm Noncommercial 1.0.0`）+ **禁止 Anthropic 及关联方访问/查看/克隆/使用**（参考 `MITNC-1.0` 排除条款），详见 [`LICENSE`](LICENSE)。
+- **Linux 内核模块（`kmod/`）与内核补丁（`patches/`）**：为保持 Linux 内核 GPL 兼容，单独遵循 **GPL-2.0**，详见 [`kmod/LICENSE`](kmod/LICENSE)。
