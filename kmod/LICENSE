@@ -1,0 +1,15 @@
+Linux Kernel Modules & Upstream Patch License Notice (`kmod/` & `patches/`)
+===========================================================================
+
+The Linux kernel modules under `kmod/` (`ec_dump.c`, `hwmon/clevo_fan.c`,
+`ecmd/clevo_ecmd.c`, declaring `SPDX-License-Identifier: GPL-2.0` and
+`MODULE_LICENSE("GPL")`) and the `acpi_call` kernel patch under `patches/`
+are licensed separately under the **GNU General Public License, version 2
+(GPL-2.0)** for Linux kernel module compatibility.
+
+See <https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html> for the
+full text of the GNU General Public License v2.0.
+
+All first-party userspace tools, scripts, configs, desktop/systemd units,
+and documentation outside `kmod/` and `patches/` are governed by the root
+`LICENSE` (Non-Commercial + NO CLAUDE / Anthropic Exclusion).
